@@ -18,9 +18,7 @@ private slots:
     void onTrayActivated(QSystemTrayIcon::ActivationReason reason);
 
 private:
-    MainWindow* m_window;
-
-    QSystemTrayIcon* m_trayIcon;
-
-    QMenu* m_menu;
+    MainWindow*          m_window;
+    QSystemTrayIcon*     m_trayIcon;
+    QMenu*               m_menu;
 };
